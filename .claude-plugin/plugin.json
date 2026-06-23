@@ -1,0 +1,10 @@
+{
+  "name": "salta",
+  "description": "Run Salta — your AI life planner — from Claude Code. Manage goals, tasks and your daily agenda in your real Salta account.",
+  "version": "1.0.0",
+  "author": { "name": "Salta", "url": "https://getsalta.app" },
+  "homepage": "https://getsalta.app/mcp",
+  "repository": "https://github.com/jnuo/salta-mcp",
+  "license": "MIT",
+  "keywords": ["salta", "planner", "tasks", "goals", "productivity", "mcp"]
+}

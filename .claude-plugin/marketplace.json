@@ -1,0 +1,15 @@
+{
+  "name": "salta-mcp",
+  "owner": { "name": "Salta", "url": "https://getsalta.app" },
+  "plugins": [
+    {
+      "name": "salta",
+      "source": "./",
+      "description": "Run Salta — your AI life planner — from Claude Code. Goals, tasks and your daily agenda in your real Salta account, plus a skill that teaches the agent to plan like Salta.",
+      "category": "productivity",
+      "homepage": "https://getsalta.app/mcp",
+      "license": "MIT",
+      "keywords": ["salta", "planner", "tasks", "goals", "productivity"]
+    }
+  ]
+}
