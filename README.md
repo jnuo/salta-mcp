@@ -1,5 +1,7 @@
 # Salta for Claude Code
 
+[![smithery badge](https://smithery.ai/badge/jnuo/salta)](https://smithery.ai/servers/jnuo/salta)
+
 [Salta](https://getsalta.app) is your AI life planner — your whole day in one
 place: the chores you forget and the goals you keep putting off. This plugin
 connects Salta to Claude Code so your agent can read your plan, create and
